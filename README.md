@@ -1,70 +1,109 @@
 # Live2D Widget feat. MyGO!!!!!
 
-个人自用的Live2D Widget，用于在任意网页上引入MyGO!!!!!的Live2D模型。
+在任意网页里挂一只 MyGO!!!!! 的看板娘。资源全部自托管，不依赖第三方 CDN。
 
-**该仓库是fork，已修改原项目中对hexo的优化与角色对话。**
+- 线上资源站：<https://2dm.anzhu0.cn/>
+- 示例页（模型在左下角）：<https://2dm.anzhu0.cn/>
 
-该仓库中所有Live2D相关资源均来自于网络，**仅供学习交流，请勿用于商业用途，如有侵权，请联系删除**。
+> 仓库内所有 Live2D 模型、贴图、立绘版权归 Craft Egg / Bushiroad 所有，来自《梦想协奏曲！少女乐团派对！》游戏数据包。**仅供学习交流，请勿用于商业用途，如有侵权请联系删除。**
 
-[**点击查看示例网页**](https://live2dmygo.anzhu0.cn/)。示例网页中模型位于左下角。
+## 快速接入
 
+在 `<head>` 或 `<body>` 里加一行：
 
-## 介绍
-
-- 本项目搭建方式参考自[nova1751/live2d-api](https://github.com/nova1751/live2d-api)。
-  - 该项目搭建方式参考自[fghrsh/live2d_api](https://github.com/fghrsh/live2d_api)。
-  - 该项目代码参考自[stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget)。
-  - 该项目模型来自[Eikanya/Live2d-model](https://github.com/Eikanya/Live2d-model)，仅供学习交流，请勿用于商业用途，如有侵权，请联系删除。
-- 本项目使用[PixiJS](https://github.com/pixijs/pixijs)重写了Live2D渲染部分。Live2D部分使用[pixi-live2d-display](https://github.com/guansss/pixi-live2d-display)进行渲染。
-- 本项目模型来自[Bestdori](https://bestdori.com/)提供的《梦想协奏曲！少女乐团派对！》游戏数据包资源。为了适配此项目，对Live2D模型进行了一些必要的修改（根据数据包源文件为每个模型生成了`index.json`）。**仅供学习交流，请勿用于商业用途，如有侵权，请联系删除**。
-- 本项目完全移除了[stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget)中的下头文本，为每位角色设计了单独的一套台词，大多数出自动画台词和游戏日常对话。
-- 由于匹配文本和动作、表情太麻烦了，文本量还很大，所以使用[DeepSeek](https://chat.deepseek.com/)为文本匹配了动作和表情。可能会出现不灵活或者OOC的情况。
-
-## TODO
-
-**🚧施工中🚧**
-
-- [x] 添加更多模型。
-- [x] 添加更多文本。
-- [x] 添加动作和表情。
-- [ ] 修正文本和动作、表情的匹配。
-- [x] 添加模型选择界面。
-
-## 使用
-
-只需在html页面的`head`或`body`中添加一行代码即可：
-
-腾讯CDN：
 ```html
-<script src="https://live2dmygo.anzhu0.cn/autoload.js"></script>
-```
-阿里CDN：
-```html
-<script src="https://test.anzhu0.cn/autoload.js"></script>
+<script src="https://2dm.anzhu0.cn/autoload.js"></script>
 ```
 
-### 自定义配置
+跨域头已由站点的 `edgeone.json` 全量下发，任何域名都可以直接引。
 
-默认情况下，只在浏览器宽度大于768px时显示模型，以防止模型对手机端网页阅读造成不便；模型默认显示在左下角。你也可以通过URL传递参数修改这个配置：
+### URL 参数
 
-腾讯CDN
 ```html
-<script src="https://live2dmygo.anzhu0.cn/autoload.js?width_limit=0&position=right&preload=ALL"></script>
-```
-阿里云CDN
-```html
-<script src="https://test.anzhu0.cn/autoload.js?width_limit=0&position=right&preload=ALL"></script>
+<script src="https://2dm.anzhu0.cn/autoload.js?width_limit=0&position=right&preload=ALL"></script>
 ```
 
-- `width_limit`：宽度限制，单位为像素，当浏览器宽度大于此值时显示模型，默认为768。
-- `position`：模型位置，可选值为`left`和`right`，默认为`left`。
-- `preload`：是否预加载模型的表情和动作，可选值为`ALL`（预加载全部表情和动作，可能导致加载新模型时网络阻塞，但动作切换较为流畅）、`IDLE`（只预加载默认表情和动作，需要时加载其他表情和动作）和`NONE`（不预加载任何表情和动作，需要时加载其他表情和动作），默认为`IDLE`。
+| 参数 | 说明 | 默认 |
+|---|---|---|
+| `width_limit` | 视口宽度大于该值才显示模型，避免挡手机端阅读 | `768` |
+| `position` | `left` / `right`，模型贴哪一边 | `left` |
+| `preload` | `ALL` 预加载全部动作表情 / `IDLE` 只预载待机 / `NONE` 按需加载 | `IDLE` |
 
-也可以下载js和css文件来进行自定义配置，详细请参考[live2d-widget配置](https://github.com/stevenjoezhang/live2d-widget#%E9%85%8D%E7%BD%AE-configuration)。
+## 相对上游改了什么
+
+本仓库 fork 自 [anzhuo114514/live2d-widget-mygo](https://github.com/anzhuo114514/live2d-widget-mygo)，代码源自 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget)，改用 PixiJS + [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display) 渲染 Cubism 2 模型。
+
+当前分支相对上游的改动：
+
+- **跨域**：新增 `edgeone.json`，对 `/*` 下发 `Access-Control-Allow-Origin: *`、`Cross-Origin-Resource-Policy: cross-origin`；`Live2DModel.from` 补 `crossOrigin: "anonymous"`。缺这一步时 `index.json` 能拿到、`.moc` 和贴图却被 CORS 拦住，模型渲染不出来。
+- **`position=right` 修复**：上游通过遍历 `document.styleSheets` 改 `cssRules` 来翻转布局，跨域引入时样式表读 `cssRules` 直接抛 `SecurityError`，参数静默失效。改成给 `<html>` 挂 `waifu-right` class，规则写在 `waifu.css` 里。
+- **文章标题检测**：见下节。
+- **模型选择面板**：从 200px 白色三列网格改成 168px 两列暗色半透明面板，位置从模型正上方挪到右侧，不再盖住角色。
+- **模型 74 → 82**，补了 307 / 313 / 325 三个卡池的 8 套造型。
+- **台词动作匹配修正 26 处**：21 处引用了该角色根本没有的动作（`model.motion()` 会静默失败，角色卡住不动），5 处动作与台词情绪相反。
+- **移除 `sigh01` 之类跨角色误用**，各角色动作库并不一致，`rana` 没有 `smile03`，`soyo` 整组没有 `sigh`，`taki` 没有 `thinking02`。
+
+## 文章标题检测
+
+打开文章页后，鼠标第一次划过**标题**或**正文**时，角色会念出这篇文章的标题；同一篇只念一次。
+
+兼容的是常见的静态博客结构，选择器按顺序取第一个命中的：
+
+| 用途 | 选择器 |
+|---|---|
+| 标题 | `h1.entry-title`、`.post-title`、`#post-title`、`.post-content h1` |
+| 正文 | `#post-content`、`.post-content`、`.entry-content` |
+
+实测环境是 **Typecho 1.2.0 + handsome**（`h1.entry-title` / `#post-content`）。Hexo 主题大多用 `.post-title`，也在覆盖范围内。
+
+**PJAX 兼容**：查标题是每次悬停时实时读 DOM，不缓存节点；去重用的 `lastPostTitle` 会在 `location.pathname` 变化时重置，同时监听 `pjax:complete`、`pjax:end`、`pjax:success`、`turbolinks:load`、`swup:content:replace` 作为兜底。所以站内跳转不刷新页面也能正常触发。
+
+台词模板在 `src/tips.js` 的 `postTitle` 键下，五个角色各两句，`{title}` 会被替换成标题文本：
+
+```js
+"postTitle": [
+  [{ "text": "《{title}》……我也写进笔记本里了。", "motion": "thinking01" }, ...]
+]
+```
+
+想换主题或加选择器，改 `src/index.js` 里的 `postTitleSelectors` / `postBodySelectors` 即可。
+
+## 部署
+
+构建产物是纯静态文件，EdgeOne Makers 直接托管。
+
+```bash
+rm -rf dist && npm run build   # 输出到 dist/
+```
+
+`edgeone.json` 放在项目根目录，关键部分：
+
+```json
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "./dist",
+  "headers": [
+    {
+      "source": "/*",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cross-Origin-Resource-Policy", "value": "cross-origin" },
+        { "key": "Access-Control-Max-Age", "value": "86400" }
+      ]
+    }
+  ]
+}
+```
+
+几个容易踩的点：
+
+- 不要把 `Access-Control-Allow-Origin: *` 和 `Access-Control-Allow-Credentials: true` 配在一起，浏览器会判定为非法组合直接拒绝。
+- `Cross-Origin-Resource-Policy` 不能省。图片能加载但 WebGL 拿不到干净的纹理，表现是模型透明或黑块。
+- 免费版配额：单文件 25 MB、单项目 20000 文件、总存储 5 GB。当前产物约 107 MB / 1453 文件，在限内。
 
 ## 模型
 
-当前包含以下模型：
+当前 82 套，五个角色。表格里每一行是一批卡池或一套服装，空格表示该角色没有这套。
 
 <table style="text-align: center;">
   <colgroup>
@@ -175,6 +214,14 @@
       <td><img src="./public/assets/040_live_event_286_r.png" alt="040_live_event_286_r"><br><span lang="ja">凛と立つ</span></td>
     </tr>
     <tr>
+      <td>live_event_287</td>
+      <td></td>
+      <td></td>
+      <td><img src="./public/assets/038_live_default.png" alt="038_live_event_287_ssr"><br>2024 年 2 月</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td><img src="./public/assets/banner_event289.png" alt="banner_event289"><br>live_event_289</td>
       <td><img src="./public/assets/036_live_event_289_ur.png" alt="036_live_event_289_ur"><br><span lang="ja">歓星の共鳴</span></td>
       <td></td>
@@ -184,11 +231,35 @@
     </tr>
     <tr>
       <td><img src="./public/assets/banner_event297.png" alt="banner_event297"><br>live_event_297</td>
-      <td><img src="./public/assets/036_live_event_297_ur.png" alt="036_live_event_286_ur"><br><span lang="ja">ああ、ひとしずくを</span></td>
-      <td><img src="./public/assets/037_live_event_297_sr.png" alt="037_live_event_286_sr"><br><span lang="ja">繋ぐアンカー</span></td>
-      <td><img src="./public/assets/038_live_event_297_sr.png" alt="038_live_event_286_ur"><br><span lang="ja">猫は今日とて</span></td>
-      <td><img src="./public/assets/039_live_event_297_ur.png" alt="039_live_event_286_ssr"><br><span lang="ja">ただ眩しくて</span></td>
-      <td><img src="./public/assets/040_live_event_297_ur.png" alt="040_live_event_286_r"><br><span lang="ja">まさかの関係</span></td>
+      <td><img src="./public/assets/036_live_event_297_ur.png" alt="036_live_event_297_ur"><br><span lang="ja">ああ、ひとしずくを</span></td>
+      <td><img src="./public/assets/037_live_event_297_sr.png" alt="037_live_event_297_sr"><br><span lang="ja">繋ぐアンカー</span></td>
+      <td><img src="./public/assets/038_live_event_297_sr.png" alt="038_live_event_297_sr"><br><span lang="ja">猫は今日とて</span></td>
+      <td><img src="./public/assets/039_live_event_297_ur.png" alt="039_live_event_297_ur"><br><span lang="ja">ただ眩しくて</span></td>
+      <td><img src="./public/assets/040_live_event_297_ur.png" alt="040_live_event_297_ur"><br><span lang="ja">まさかの関係</span></td>
+    </tr>
+    <tr>
+      <td>live_event_307</td>
+      <td><img src="./public/assets/036_live_event_307_ssr.png" alt="036_live_event_307_ssr"><br><span lang="ja">心を歌う少女</span></td>
+      <td><img src="./public/assets/037_live_event_307_ur.png" alt="037_live_event_307_ur"><br><span lang="ja">バンドの中心人物</span></td>
+      <td><img src="./public/assets/038_live_event_307_ur.png" alt="038_live_event_307_ur"><br><span lang="ja">ライク・ア・キャット</span></td>
+      <td><img src="./public/assets/039_live_event_307_sr.png" alt="039_live_event_307_sr"><br><span lang="ja">みんなの『お母さん』</span></td>
+      <td><img src="./public/assets/040_live_event_307_sr.png" alt="040_live_event_307_sr"><br><span lang="ja">リズム・リ・スタート</span></td>
+    </tr>
+    <tr>
+      <td>live_event_313</td>
+      <td></td>
+      <td><img src="./public/assets/037_live_event_313_ur.png" alt="037_live_event_313_ur"><br></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>live_event_325</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><img src="./public/assets/040_live_event_325_sr.png" alt="040_live_event_325_sr"><br></td>
     </tr>
     <tr>
       <td><img src="./public/assets/banner_gacha1330.png" alt="banner_gacha1330"><img src="./public/assets/banner_gacha1379.png" alt="banner_gacha1379"><img src="./public/assets/banner_gacha1391.png" alt="banner_gacha1391"><img src="./public/assets/banner_gacha1445.png" alt="banner_gacha1445"><img src="./public/assets/banner_gacha1517.png" alt="banner_gacha1517"><br>birthday_2024</td>
@@ -232,3 +303,64 @@
     </tr>
   </tbody>
 </table>
+
+`live_event_287` 这套服装只有模型资源进了数据包，官方还没实装，没有卡面和 Q 版形象，表里先拿乐奈默认造型的图占位。
+
+## 目录结构
+
+```
+public/
+  autoload.js            入口，被 <script> 引入后按需加载其余资源
+  waifu.css              样式，含左右两侧布局规则
+  live2d.min.js          Cubism 2 运行时
+  assets/                180x180 的 Q 版缩略图，给模型面板用
+  model/
+    {角色}/{资产名}/
+      index.json         模型描述：moc、physics、贴图、动作、表情
+      *.moc / *.physics.json / texture_0*.png
+    {角色}/{角色}_general/
+      动作 .mtn、表情 .exp.json、通用底图
+src/
+  autoload.js            读取 URL 参数、加载资源
+  index.js               面板、事件、文章标题检测
+  model.js               PIXI 应用与 Live2DModel 装载
+  tips.js                全部台词与动作绑定
+  modelList.js           模型清单，顺序即面板顺序
+```
+
+`{角色}_general` 目录只有动作和表情，没有 `.moc`，所以它本身不是一个可用模型，只是各套服装共用的动作库。
+
+## 加模型
+
+`scripts/fetch-models.mjs` 可以直接从 Bestdori 拉一套新模型：读 `buildData.asset` 拿到真实文件名，下 moc、physics、贴图，照同角色的 `index.json` 生成描述文件，再顺手补上 180x180 的 Q 版缩略图。
+
+```bash
+node scripts/fetch-models.mjs 036_live_event_307_ssr 037_live_event_313_ur
+```
+
+拉完把资产名加进 `src/modelList.js` 对应角色的数组里，`npm run build` 即可。脚本靠资产名前三位判断角色，目前只映射了 036–040（MyGO 五人），要加别的乐队改 `CHARS`。
+
+Bestdori 的路径规律：
+
+- 模型：`assets/{server}/live2d/chara/{资产名}_rip/buildData.asset`
+- 缩略图：`assets/{server}/thumb/costume/group{N}_rip/{资产名}.png`，`group` 编号要挨个试，不同批次不一样
+
+## TODO
+
+- [x] 添加更多模型
+- [x] 添加更多文本
+- [x] 添加动作和表情
+- [x] 修正文本和动作、表情的匹配
+- [x] 添加模型选择界面
+- [ ] 补 307 之后新卡池的模型
+- [ ] 把面板的 Q 版缩略图换成按角色分组的懒加载
+
+## 来源与致谢
+
+- 搭建方式参考 [nova1751/live2d-api](https://github.com/nova1751/live2d-api)，其上游是 [fghrsh/live2d_api](https://github.com/fghrsh/live2d_api)
+- 代码源自 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget)
+- 渲染用 [PixiJS](https://github.com/pixijs/pixijs) + [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display)
+- 模型与卡面数据来自 [Bestdori](https://bestdori.com/)
+- 台词大多出自动画与游戏对话
+
+原项目移除了 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 里那套通用提示文本，每个角色单独写了一套台词。早期台词到动作的绑定是拿 DeepSeek 批量生成的，会有不灵活或 OOC 的地方，遇到错配直接改 `src/tips.js`。
