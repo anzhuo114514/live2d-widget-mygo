@@ -181,6 +181,70 @@ const tips = {
         {
           "text": "买了许多便签……感觉可以用便签来排列话语……",
           "motion": "smile01"
+        },
+        {
+          "text": "今天的笔记本封面，是水母。",
+          "motion": "thinking01"
+        },
+        {
+          "text": "……那个，我能把这段旋律写下来吗。",
+          "motion": "serious01"
+        },
+        {
+          "text": "星星在天文馆里，比外面更亮一点。",
+          "motion": "smile02"
+        },
+        {
+          "text": "企鹅走路的时候，好像也在迷路。",
+          "motion": "smile01"
+        },
+        {
+          "text": "我买了新的创可贴，是深海鱼系列。",
+          "motion": "smile03"
+        },
+        {
+          "text": "如果迷路了，就一直走下去，总会有路的。",
+          "motion": "kime01"
+        },
+        {
+          "text": "对不起……我刚才，在发呆。",
+          "motion": "shame01"
+        },
+        {
+          "text": "这首歌，是我心里的声音。",
+          "motion": "sing02"
+        },
+        {
+          "text": "大家都是怎么找到自己位置的……",
+          "motion": "thinking02"
+        },
+        {
+          "text": "我想变成，能好好说话的人。",
+          "motion": "sad02"
+        },
+        {
+          "text": "……谢谢。我会记住的。",
+          "motion": "kandou01"
+        },
+        {
+          "text": "灯，会亮到最后一刻。",
+          "motion": "kime02"
+        },
+        {
+          "text": "我不想再，只是等着了。",
+          "motion": "serious02"
+        },
+        {
+          "text": "一起的话，就算绕远路也没关系。",
+          "motion": "smile04"
+        },
+        {
+          "text": "……这个，给你。我自己做的。",
+          "motion": "shame02"
+        },
+        {
+          "text": "我不会放弃的。因为已经说好了。",
+          "motion": "kandou03"
         }
       ],
       [
@@ -471,6 +535,70 @@ const tips = {
         {
           "text": "抽中了2张Ave Mujica假面舞会入场券……真是奇迹！",
           "motion": "surprised01"
+        },
+        {
+          "text": "今天的发型，是不是有点太用力了？",
+          "motion": "smile02"
+        },
+        {
+          "text": "我可是很努力在练吉他的哦！",
+          "motion": "kime01"
+        },
+        {
+          "text": "诶，这个和弦……换得太快了吧！",
+          "motion": "surprised01"
+        },
+        {
+          "text": "被大家需要的感觉，真好。",
+          "motion": "kandou01"
+        },
+        {
+          "text": "不要讨厌我嘛～",
+          "motion": "shame01"
+        },
+        {
+          "text": "拍照拍照！这个角度最好看！",
+          "motion": "smile03"
+        },
+        {
+          "text": "呜……手指又起茧了。",
+          "motion": "sad01"
+        },
+        {
+          "text": "soyorin，我们一起回家吧？",
+          "motion": "smile01"
+        },
+        {
+          "text": "我是不是，有点太吵了……",
+          "motion": "shame02"
+        },
+        {
+          "text": "努力的样子，也是有魅力的对吧！",
+          "motion": "wink01"
+        },
+        {
+          "text": "这次Live，我一定站到最前面！",
+          "motion": "kime02"
+        },
+        {
+          "text": "被夸了！今天一整天都有干劲！",
+          "motion": "kandou02"
+        },
+        {
+          "text": "……其实，我也有不安的时候。",
+          "motion": "sad02"
+        },
+        {
+          "text": "吉他现在能弹完整首了哦，听一下？",
+          "motion": "smile04"
+        },
+        {
+          "text": "啊，妆花了……别看我！",
+          "motion": "angry01"
+        },
+        {
+          "text": "大家，等我一下！马上就好！",
+          "motion": "serious01"
         }
       ],
       [
@@ -668,6 +796,70 @@ const tips = {
         },
         {
           "text": "哦哦～有抹茶饮料的活动。我要去。",
+          "motion": "smile04"
+        },
+        {
+          "text": "抹茶芭菲。要两个。",
+          "motion": "smile02"
+        },
+        {
+          "text": "猫，是不会被叫住的。",
+          "motion": "kime01"
+        },
+        {
+          "text": "……这里的饭，好吃。",
+          "motion": "smile04"
+        },
+        {
+          "text": "困了。睡了。",
+          "motion": "sigh01"
+        },
+        {
+          "text": "你，身上有好吃的东西的味道。",
+          "motion": "niya01"
+        },
+        {
+          "text": "弹吉他，是玩。",
+          "motion": "smile01"
+        },
+        {
+          "text": "无聊。走了。",
+          "motion": "bye01"
+        },
+        {
+          "text": "被摸了头。……再摸一次也可以。",
+          "motion": "shame01"
+        },
+        {
+          "text": "抹茶和红豆，都要。",
+          "motion": "smile02"
+        },
+        {
+          "text": "这个音，喜欢。",
+          "motion": "kime01"
+        },
+        {
+          "text": "……嗯？发生了什么？",
+          "motion": "surprised01"
+        },
+        {
+          "text": "人太多了。不喜欢。",
+          "motion": "angry01"
+        },
+        {
+          "text": "狸希，很吵。",
+          "motion": "serious01"
+        },
+        {
+          "text": "坐在高处，风很舒服。",
+          "motion": "smile01"
+        },
+        {
+          "text": "饿了。现在就要吃。",
+          "motion": "sigh01"
+        },
+        {
+          "text": "一起弹的话，会更有趣。",
           "motion": "smile04"
         }
       ],
@@ -899,6 +1091,70 @@ const tips = {
         {
           "text": "小祥竟然就是Oblivionis……开玩笑吧……？",
           "motion": "surprised01"
+        },
+        {
+          "text": "大家辛苦了，我准备了茶点。",
+          "motion": "smile02"
+        },
+        {
+          "text": "诶，我有说过那种话吗？",
+          "motion": "ando01"
+        },
+        {
+          "text": "有些事情，装作没看见比较好哦。",
+          "motion": "smile03"
+        },
+        {
+          "text": "请不要叫我 soyorin。",
+          "motion": "angry02"
+        },
+        {
+          "text": "……为什么，会变成这样呢。",
+          "motion": "sad02"
+        },
+        {
+          "text": "我只是，想让大家都在而已。",
+          "motion": "cry01"
+        },
+        {
+          "text": "嗯，我会好好考虑的。",
+          "motion": "thinking01"
+        },
+        {
+          "text": "这种事，早一点说不好吗。",
+          "motion": "serious02"
+        },
+        {
+          "text": "小睦……不，没什么。",
+          "motion": "odoodo01"
+        },
+        {
+          "text": "照片要好好拍哦，以后能派上用场。",
+          "motion": "wink01"
+        },
+        {
+          "text": "茶要凉了哦。",
+          "motion": "smile01"
+        },
+        {
+          "text": "我不擅长，被人看穿。",
+          "motion": "shame02"
+        },
+        {
+          "text": "需要我帮忙吗？我很擅长这些的。",
+          "motion": "smile04"
+        },
+        {
+          "text": "那孩子，其实很单纯呢。",
+          "motion": "thinking02"
+        },
+        {
+          "text": "太过分了……真的。",
+          "motion": "sad03"
+        },
+        {
+          "text": "都说了，不要这样。",
+          "motion": "serious04"
         }
       ],
       [
@@ -1109,6 +1365,70 @@ const tips = {
         {
           "text": "Ave Mujica这么喜欢搞舞台剧……这真的还算乐队吗？",
           "motion": "thinking01"
+        },
+        {
+          "text": "灯的歌，我来打鼓。",
+          "motion": "serious01"
+        },
+        {
+          "text": "别随便碰鼓。",
+          "motion": "angry01"
+        },
+        {
+          "text": "练习时间到了。",
+          "motion": "serious02"
+        },
+        {
+          "text": "……我不是在生气。",
+          "motion": "pui01"
+        },
+        {
+          "text": "麻烦死了。",
+          "motion": "sigh01"
+        },
+        {
+          "text": "这个节奏，慢了半拍。",
+          "motion": "thinking01"
+        },
+        {
+          "text": "灯，你在听吗？",
+          "motion": "smile01"
+        },
+        {
+          "text": "别把责任都推给别人。",
+          "motion": "angry02"
+        },
+        {
+          "text": "……谢谢，这次就算了。",
+          "motion": "shame01"
+        },
+        {
+          "text": "再来一遍。直到弹对为止。",
+          "motion": "kime01"
+        },
+        {
+          "text": "我不擅长说好听的话。",
+          "motion": "sad01"
+        },
+        {
+          "text": "鼓棒断了……又要买新的。",
+          "motion": "sigh02"
+        },
+        {
+          "text": "熊猫，很可爱。……怎么了？",
+          "motion": "shame02"
+        },
+        {
+          "text": "Live之前，手会抖。",
+          "motion": "ando01"
+        },
+        {
+          "text": "大家都太随便了。",
+          "motion": "angry03"
+        },
+        {
+          "text": "……我也有想守护的东西。",
+          "motion": "kime01"
         }
       ]
     ],
