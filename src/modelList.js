@@ -15,7 +15,8 @@ const modelList = [
     "tomori/036_dream_festival_3_ur",
     "tomori/036_collabo_a_ur",
     "tomori/036_collabo_d_3_ur",
-    "tomori/036_2024_furisode"
+    "tomori/036_2024_furisode",
+    "tomori/036_live_event_307_ssr"
   ],
   [
     "anon/037_casual-2023",
@@ -33,6 +34,8 @@ const modelList = [
     "anon/037_birthday_2024_ssr",
     "anon/037_dream_festival_3_ur",
     "anon/037_collabo_a_ur",
+    "anon/037_live_event_307_ur",
+    "anon/037_live_event_313_ur",
   ],
   [
     "rana/038_casual-2023",
@@ -48,6 +51,8 @@ const modelList = [
     "rana/038_birthday_2024_ssr",
     "rana/038_dream_festival_3_ur",
     "rana/038_collabo_a_ur",
+    "rana/038_live_event_287_ssr",
+    "rana/038_live_event_307_ur",
   ],
   [
     "soyo/039_casual-2023",
@@ -64,6 +69,7 @@ const modelList = [
     "soyo/039_birthday_2024_ssr",
     "soyo/039_dream_festival_3_ur",
     "soyo/039_collabo_a_ur",
+    "soyo/039_live_event_307_sr",
   ],
   [
     "taki/040_casual-2023",
@@ -81,7 +87,9 @@ const modelList = [
     "taki/040_dream_festival_3_ur",
     "taki/040_collabo_a_ur",
     "taki/040_arbeit",
-    "taki/040_event_277_story_01"
+    "taki/040_event_277_story_01",
+    "taki/040_live_event_307_sr",
+    "taki/040_live_event_325_sr"
   ]
 ]
 

@@ -317,20 +317,41 @@
 #texture-selection-panel {
   position: absolute;
   top: 0px;
-  right: 20px;
-  width: 200px;
+  right: -70px;
+  box-sizing: border-box;
+  width: 168px;
   height: auto;
-  max-height: 300px;
+  max-height: 264px;
   overflow-y: auto;
-  background-color: rgba(255, 255, 255, 0.95);
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  padding: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  overscroll-behavior: contain;
+  background-color: rgba(22, 24, 28, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
   z-index: 10;
   display: block;
-  column-count: 3;
-  column-gap: 5px;
+  column-count: 2;
+  column-gap: 6px;
+  color: #e6e8ea;
+}
+
+#model-selection-panel::-webkit-scrollbar,
+#texture-selection-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+#model-selection-panel::-webkit-scrollbar-thumb,
+#texture-selection-panel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 3px;
+}
+
+#model-selection-panel::-webkit-scrollbar-track,
+#texture-selection-panel::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 #model-selection-panel button,
@@ -338,19 +359,23 @@
   display: inline-block;
   width: 100%;
   height: auto;
-  padding: 0;
-  background: none;
-  border: 1px solid #ccc;
-  border-radius: 3px;
+  min-height: 30px;
+  padding: 2px;
+  color: #e6e8ea;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
   overflow: hidden;
   cursor: pointer;
-  transition: background 0.3s ease;
-  margin-bottom: 5px;
+  transition: background 0.3s ease, border-color 0.3s ease;
+  margin-bottom: 6px;
 }
 
 #model-selection-panel button:hover,
 #texture-selection-panel button:hover {
-  background: #e0e0e0;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.28);
 }
 
 #model-selection-panel button img,
@@ -358,4 +383,43 @@
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* 右侧布局（autoload.js 通过 html.waifu-right 开启，避免跨域读取 cssRules） */
+html.waifu-right #waifu-toggle {
+  left: auto;
+  right: 0;
+  margin-left: 0;
+  margin-right: -100px;
+  padding: 5px 5px 5px 2px;
+  transition: margin-right 1s;
+}
+
+html.waifu-right #waifu-toggle.waifu-toggle-active {
+  margin-right: -50px;
+}
+
+html.waifu-right #waifu-toggle.waifu-toggle-active:hover {
+  margin-right: -30px;
+}
+
+html.waifu-right #waifu {
+  left: auto;
+  right: -40px;
+}
+
+html.waifu-right #waifu-tips {
+  left: auto;
+  right: 20px;
+}
+
+html.waifu-right #waifu-tool {
+  right: auto;
+  left: 100px;
+}
+
+html.waifu-right #model-selection-panel,
+html.waifu-right #texture-selection-panel {
+  right: auto;
+  left: -70px;
 }

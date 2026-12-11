@@ -79,7 +79,7 @@ async function loadWidget() {
             } else if (textureName === "040_event_277_story_01") {
                 textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}">羽泽咖啡店制服</button>`;
             } else {
-                textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}"><img src="${getConfig().cdnPath}assets/${textureName}.png" alt="${textureName}"></button>`;
+                textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}"><img src="${getConfig().cdnPath}assets/${textureName}.png" onerror="this.onerror=null;this.src='${getConfig().cdnPath}model/${textureStr}/texture_01.png'" alt="${textureName}"></button>`;
             }
         });
         texturePanel.innerHTML = textureButtonsHtml;
@@ -124,11 +124,54 @@ async function loadWidget() {
                 }, 18000);
             }
         }, 1000);
+        // 文章标题检测：每次实时查询 DOM，pjax 换页后无需重新绑定
+        const postTitleSelectors = ["h1.entry-title", ".post-title", "#post-title", ".post-content h1"];
+        const postBodySelectors = ["#post-content", ".post-content", ".entry-content"];
+        let lastPostTitle = null;
+        let lastPostPath = null;
+
+        function readPostTitle() {
+            for (const selector of postTitleSelectors) {
+                const element = document.querySelector(selector);
+                const text = element && element.textContent.trim();
+                if (text) return text;
+            }
+            return "";
+        }
+
+        function resetPostTitle() {
+            lastPostTitle = null;
+            lastPostPath = null;
+        }
+
+        // jquery-pjax / swup / turbolinks 各触发各的事件，收得到就立刻重置，收不到靠 pathname 兜底
+        ["pjax:complete", "pjax:end", "pjax:success", "turbolinks:load", "swup:content:replace"].forEach(name =>
+            document.addEventListener(name, resetPostTitle)
+        );
+
+        function showPostTitle(target) {
+            if (!postTitleSelectors.some(s => target.closest(s)) && !postBodySelectors.some(s => target.closest(s))) return false;
+            const path = location.pathname;
+            if (path !== lastPostPath) {
+                lastPostPath = path;
+                lastPostTitle = null;
+            }
+            const title = readPostTitle();
+            if (!title || title === lastPostTitle) return false;
+            lastPostTitle = title;
+            const templates = (result.postTitle && result.postTitle[getModelId()]) || [];
+            const template = randomSelection(templates);
+            if (!template) return false;
+            showMessage(model, { text: template.text.replace(/\{title\}/g, title), motion: template.motion }, 6000, 10);
+            return true;
+        }
+
         window.addEventListener("mouseover", event => {
             if (event.target.closest("#live2d")) {
                 showMessage(model, getMessageArray(), 4000, 9);
                 return;
             }
+            if (showPostTitle(event.target)) return;
             for (let { selector, text } of result.mouseover) {
                 if (!event.target.closest(selector)) continue;
                 if (lastHoverElement === selector) return;

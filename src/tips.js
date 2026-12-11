@@ -1273,6 +1273,58 @@ const tips = {
       ]
     ]
   },
+  "postTitle": [
+    [
+      {
+        "text": "《{title}》……我也写进笔记本里了。",
+        "motion": "thinking01"
+      },
+      {
+        "text": "这个题目……读起来像是在唱歌。",
+        "motion": "smile01"
+      }
+    ],
+    [
+      {
+        "text": "《{title}》？这个标题挺有意思的嘛！",
+        "motion": "smile02"
+      },
+      {
+        "text": "哦哦，《{title}》，看着就很厉害的样子。",
+        "motion": "smile01"
+      }
+    ],
+    [
+      {
+        "text": "《{title}》……抹茶味的吗？",
+        "motion": "thinking01"
+      },
+      {
+        "text": "念起来有点绕口呢，《{title}》。",
+        "motion": "smile01"
+      }
+    ],
+    [
+      {
+        "text": "《{title}》啊……写得真用心呢。",
+        "motion": "smile02"
+      },
+      {
+        "text": "这个标题……听起来像是有故事的样子。",
+        "motion": "smile01"
+      }
+    ],
+    [
+      {
+        "text": "《{title}》……标题取得还行。",
+        "motion": "serious01"
+      },
+      {
+        "text": "又是这种标题……行吧。",
+        "motion": "sigh01"
+      }
+    ]
+  ],
   "mouseover": [
     {
       "selector": "#waifu-tool-hitokoto",
