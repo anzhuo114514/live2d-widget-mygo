@@ -132,7 +132,7 @@ const tips = {
         },
         {
           "text": "发现了好东西……太好了！",
-          "motion": "surprised01"
+          "motion": "smile02"
         },
         {
           "text": "……我想要透明的盒子，想把石头都摆在一起……",
@@ -334,7 +334,7 @@ const tips = {
         },
         {
           "text": "诶，不会吧，又有货了？这难道是命中注定的吗！？不不这个月可不能再买了……",
-          "motion": "thinking02"
+          "motion": "surprised01"
         },
         {
           "text": "那个风衣的兜帽上有猫耳，感觉应该挺适合小乐奈的吧？",
@@ -762,7 +762,7 @@ const tips = {
         },
         {
           "text": "「soyorin」听起来有点讨厌呀～",
-          "motion": "shame02"
+          "motion": "angry01"
         },
         {
           "text": "我是不熬夜主义者。",
@@ -1136,7 +1136,7 @@ const tips = {
       [
         {
           "text": "有黑客！有黑客！",
-          "motion": "surprised02"
+          "motion": "surprised01"
         },
         {
           "text": "控制台……是用来做什么的？",
@@ -1154,7 +1154,7 @@ const tips = {
         },
         {
           "text": "看到网页就想打开控制台，感觉和小爱音一样很没有品味呢……",
-          "motion": "sigh01"
+          "motion": "shame01"
         }
       ],
       [
@@ -1164,7 +1164,7 @@ const tips = {
         },
         {
           "text": "竟然打开了控制台……？你想要干什么？",
-          "motion": "serious02"
+          "motion": "surprised01"
         }
       ]
     ],
@@ -1354,7 +1354,7 @@ const tips = {
         [
           {
             "text": "小爱音要是有这样的品味就好了。",
-            "motion": "sigh01"
+            "motion": "sad01"
           }
         ],
         [
@@ -1430,7 +1430,7 @@ const tips = {
         [
           {
             "text": "既然灯觉得这件衣服好，那我就换一下吧。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ]
       ]
@@ -1465,7 +1465,7 @@ const tips = {
         [
           {
             "text": "哈？要照相？",
-            "motion": "surprised02"
+            "motion": "surprised01"
           }
         ]
       ]
@@ -2037,13 +2037,13 @@ const tips = {
         [
           {
             "text": "我是「抹茶芭菲猫」。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
           {
             "text": "跟小爱音说了很多次，她还是叫我「soyorin」呢……真是麻烦的孩子。",
-            "motion": "sigh01"
+            "motion": "shame01"
           }
         ],
         [
@@ -2212,13 +2212,13 @@ const tips = {
         [
           {
             "text": "😼😻❤️🍵🍨🍜",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
           {
             "text": "感觉小爱音的表情的品味也很微妙呢……",
-            "motion": "sigh01"
+            "motion": "shame01"
           }
         ],
         [
@@ -2317,7 +2317,7 @@ const tips = {
         [
           {
             "text": "有趣的评论。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
@@ -2450,7 +2450,7 @@ const tips = {
         [
           {
             "text": "做点热巧克力之类的吧。还可以暖身子。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
@@ -2526,7 +2526,7 @@ const tips = {
         [
           {
             "text": "五童子里面竟然有三个人负责打击乐……是不是有点失衡了？",
-            "motion": "thinking02"
+            "motion": "thinking01"
           }
         ]
       ]
@@ -2732,7 +2732,7 @@ const tips = {
         [
           {
             "text": "狸希做的南瓜灯。有趣的脸。",
-            "motion": "smile03"
+            "motion": "smile02"
           },
           {
             "text": "不给糖就捣蛋……快点，糖！",
@@ -2746,7 +2746,7 @@ const tips = {
           },
           {
             "text": "我不想变装……要准备的只有给小乐奈的糖果了吧。",
-            "motion": "sigh01"
+            "motion": "shame01"
           }
         ],
         [
@@ -3027,7 +3027,7 @@ const tips = {
           },
           {
             "text": "我知道哪里凉快。要来吗？",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
@@ -3213,7 +3213,7 @@ const tips = {
           },
           {
             "text": "柚饼子配上热乎乎的茶。真美味。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
@@ -3322,7 +3322,7 @@ const tips = {
         [
           {
             "text": "早安。昨晚又熬夜了，感觉好困啊。去学校再睡吧。",
-            "motion": "sigh01"
+            "motion": "sad01"
           },
           {
             "text": "早安。昨晚又通宵了……感觉不能再这样下去了……",
@@ -3351,7 +3351,7 @@ const tips = {
           },
           {
             "text": "上午好！诶？狸希在群里发了信息……？她不上课吗？",
-            "motion": "thinking01"
+            "motion": "surprised01"
           }
         ],
         [
@@ -3377,7 +3377,7 @@ const tips = {
         [
           {
             "text": "上午好。刚刚又睡了一节课。但是为什么总是感觉身后有人在盯着我？",
-            "motion": "sigh01"
+            "motion": "sad01"
           },
           {
             "text": "上午好。等等，外面树上的是野猫吗！？",
@@ -3406,7 +3406,7 @@ const tips = {
           },
           {
             "text": "中午了啊……稍微站起来活动一下吧？",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ],
         [
@@ -3440,7 +3440,7 @@ const tips = {
           },
           {
             "text": "中午了。海铃又躲起来了……去找找她吧。",
-            "motion": "smile03"
+            "motion": "smile02"
           }
         ]
       ]
@@ -3475,7 +3475,7 @@ const tips = {
           },
           {
             "text": "下午了。功课，好无聊。好想开Live。",
-            "motion": "sigh01"
+            "motion": "sad01"
           }
         ],
         [
