@@ -79,7 +79,9 @@ async function loadWidget() {
             } else if (textureName === "040_event_277_story_01") {
                 textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}">羽泽咖啡店制服</button>`;
             } else {
-                textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}"><img src="${getConfig().cdnPath}assets/${textureName}.png" onerror="this.onerror=null;this.src='${getConfig().cdnPath}model/${textureStr}/texture_01.png'" alt="${textureName}"></button>`;
+                // assets 缺图时回落到该角色默认造型的 Q 版图，不用模型贴图（纹理是 UV 图集，显示出来是碎片）
+                const fallback = `${getConfig().cdnPath}assets/${textureName.slice(0, 3)}_live_default.png`;
+                textureButtonsHtml += `<button class="texture-option" data-texture-index="${index}"><img src="${getConfig().cdnPath}assets/${textureName}.png" onerror="this.onerror=null;this.src='${fallback}'" alt="${textureName}"></button>`;
             }
         });
         texturePanel.innerHTML = textureButtonsHtml;
